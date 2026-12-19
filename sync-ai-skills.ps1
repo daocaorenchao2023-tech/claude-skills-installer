@@ -309,7 +309,7 @@ AI Skills 离线迁移包（anatomy + motion-educator）
   4. 重启 Obsidian / Claude Code，让 skill 生效
 
 如果两台电脑在同一局域网，也可以不打包，直接在新电脑上执行：
-  powershell -ExecutionPolicy Bypass -File sync-ai-skills.ps1 -Action Import -BundlePath "\源电脑名\共享目录\ai-skills-bundle"
+  powershell -ExecutionPolicy Bypass -File sync-ai-skills.ps1 -Action Import -BundlePath "\\源电脑名\共享目录\ai-skills-bundle"
 
 包内结构：
   .claude\skills\anatomy            -> 复制到 %USERPROFILE%\.claude\skills\anatomy
